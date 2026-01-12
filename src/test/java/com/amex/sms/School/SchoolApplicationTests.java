@@ -8,6 +8,8 @@ class SchoolApplicationTests {
 
 	@Test
 	void contextLoads() {
+
+		System.out.println("contextLoads");
 	}
 
 }
